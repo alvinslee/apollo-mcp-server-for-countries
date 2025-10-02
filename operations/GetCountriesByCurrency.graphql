@@ -1,0 +1,20 @@
+query GetCountriesByCurrency($currency: String!) {
+  countries(filter: { currency: { eq: $currency } }) {
+    code
+    name
+    native
+    capital
+    emoji
+    currency
+    currencies
+    continent {
+      code
+      name
+    }
+    languages {
+      code
+      name
+      native
+    }
+  }
+}

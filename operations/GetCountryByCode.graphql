@@ -1,0 +1,34 @@
+query GetCountryByCode($code: ID!) {
+  country(code: $code) {
+    code
+    name
+    native
+    capital
+    emoji
+    emojiU
+    currency
+    currencies
+    phone
+    phones
+    awsRegion
+    continent {
+      code
+      name
+    }
+    languages {
+      code
+      name
+      native
+      rtl
+    }
+    states {
+      code
+      name
+    }
+    subdivisions {
+      code
+      name
+      emoji
+    }
+  }
+}

@@ -1,0 +1,19 @@
+query GetLanguageByCode($code: ID!) {
+  language(code: $code) {
+    code
+    name
+    native
+    rtl
+    countries {
+      code
+      name
+      native
+      capital
+      emoji
+      continent {
+        code
+        name
+      }
+    }
+  }
+}

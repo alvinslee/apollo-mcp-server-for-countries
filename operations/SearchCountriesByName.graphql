@@ -1,0 +1,19 @@
+query SearchCountriesByName($searchTerm: String!) {
+  countries(filter: { name: { regex: $searchTerm } }) {
+    code
+    name
+    native
+    capital
+    emoji
+    currency
+    continent {
+      code
+      name
+    }
+    languages {
+      code
+      name
+      native
+    }
+  }
+}

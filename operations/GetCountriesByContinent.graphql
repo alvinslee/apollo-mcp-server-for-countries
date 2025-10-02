@@ -1,0 +1,19 @@
+query GetCountriesByContinent($continentCode: String!) {
+  countries(filter: { continent: { eq: $continentCode } }) {
+    code
+    name
+    native
+    capital
+    emoji
+    currency
+    continent {
+      code
+      name
+    }
+    languages {
+      code
+      name
+      native
+    }
+  }
+}

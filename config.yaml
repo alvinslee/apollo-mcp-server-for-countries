@@ -1,0 +1,11 @@
+endpoint: https://countries.trevorblades.com/graphql
+transport:
+  type: streamable_http
+  port: 5000
+operations:
+  source: local
+  paths:
+    - ./operations
+schema:
+  source: local
+  path: ./api.graphql

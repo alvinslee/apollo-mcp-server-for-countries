@@ -1,0 +1,13 @@
+query GetAllLanguages {
+  languages {
+    code
+    name
+    native
+    rtl
+    countries {
+      code
+      name
+      emoji
+    }
+  }
+}
